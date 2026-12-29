@@ -1,5 +1,7 @@
 # Apple Device Inventory
 
+![Device Inventory UI](./device_inventory_ui.jpg)
+
 A lightweight, self-hosted web application for documenting, maintaining, and
 restoring a personal collection of Apple hardware. Built with Python, Flask,
 Gunicorn, and SQLite, it runs in a single Docker container on a local network.
